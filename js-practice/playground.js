@@ -52,3 +52,52 @@ const quad = numbers.map(n=>n*4)
 console.log(`quad: ${quad}`)
 //this concept is called "callback functoin in js"
 // when we pass pfunction as a parameterin another function
+
+//19-04-2026
+// Destructuring in JavaScript
+
+// Array destructuring
+const languages = ['javascript', 'python', 'c++']
+const [first, second] = languages
+console.log(`first: ${first}, second: ${second}`)
+
+// Object Destructuring
+const student = {
+    name: 'Ayush',
+    course: 'React',
+    year: 2026
+}
+console.log(student)
+
+const { name, course } = student
+console.log(`name: ${name}, course: ${course}`)
+
+// Another example
+const colors = ['Red', 'Green', 'Blue']
+const [c1, c2, c3] = colors
+console.log(c1, c2, c3)
+
+// Skipping values
+const marks = [90, 85, 88]
+const [, science] = marks
+console.log(science)
+
+// Default value
+const scores = [100]
+const [maths, physics = 0] = scores
+console.log(maths, physics)
+
+// Renaming variables
+const user = {
+    username: 'I am ayush kumar srivastava'
+}
+const { username: uname } = user
+console.log(uname)
+
+
+//function parameter Destructuing
+const printStudent =( {sName, sRoll} ) => {
+    console.log(sName, sRoll)
+}
+//calling function 
+printStudent({ sName: 'Ayush', sRoll: 101})
